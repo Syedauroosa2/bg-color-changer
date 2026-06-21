@@ -1,0 +1,17 @@
+function randomColor(){
+    let letters = "0123456789ABCDEF";
+    let colors = "#";
+
+    for (let i = 0; i< 6 ; i++){
+        colors += letters[ Math.floor (Math.random() * letters.length)];
+    }
+    return colors;
+}
+
+document.getElementById('change').addEventListener('click' , ()=>{
+    let colorChanger = randomColor();
+    document.body.style.backgroundColor = colorChanger;
+})
+
+
+// += is also a assignment operator
